@@ -53,7 +53,7 @@ Let's take a look at what files are generated in the current workspace.
 
 ```bash
 $ ls
-foo.c  foo.gcno  foo.h  foo.o  img  main.c  main.exe  main.gcno  main.o  makefile  README.md  README-CN.md
+foo.c  foo.gcno  foo.h  foo.o  img  main.c  main.exe  main.gcno  main.o  makefile  README.md
 ```
 
 After compilation, in addition to generating `main` and `.o` files, there are also two `.gcno` files.
@@ -72,7 +72,7 @@ when num is equal to 2...
 
 # After main is executed, two .gcda files are generated
 $ ls
-foo.c  foo.gcda  foo.gcno  foo.h  foo.o  img  main.c  main.exe  main.gcda  main.gcno  main.o  makefile  README.md  README-CN.md
+foo.c  foo.gcda  foo.gcno  foo.h  foo.o  img  main.c  main.exe  main.gcda  main.gcno  main.o  makefile  README.md
 ```
 
 > The `.gcda` count data file is generated when a program containing object files built with the GCC `-fprofile-arcs` option is executed. A separate `.gcda` file is created for each object file compiled with this option. It contains arc transition counts, value profile counts, and some summary information.
@@ -136,13 +136,13 @@ Overall coverage rate:
 
 ## Code coverage report
 
-![index](img/index.png)
+![index](https://github.com/shenxianpeng/gcov-example/blob/master/img/index.png)
 
-![example](img/example.png)
+![example](https://github.com/shenxianpeng/gcov-example/blob/master/img/example.png)
 
-![main.c](img/main.c.png)
+![main.c](https://github.com/shenxianpeng/gcov-example/blob/master/img/main.c.png)
 
-![foo.c](img/foo.c.png)
+![foo.c](https://github.com/shenxianpeng/gcov-example/blob/master/img/foo.c.png)
 
 Note: git checkout to `coverage` branch, under `out` directory to view or download the report.
 
