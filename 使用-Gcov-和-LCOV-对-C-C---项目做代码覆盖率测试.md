@@ -52,7 +52,7 @@ gcc -fPIC -fprofile-arcs -ftest-coverage -o main main.o foo.o
 
 ```bash
 $ ls
-foo.c  foo.gcno  foo.h  foo.o  img  main.c  main.exe  main.gcno  main.o  makefile  README.md  README-CN.md
+foo.c  foo.gcno  foo.h  foo.o  img  main.c  main.exe  main.gcno  main.o  makefile  README.md
 ```
 
 在编译完成后，除了生成 `main`, `.o` 之外，还多了两个 `.gcno` 文件。`.gcno` 是注释文件，在加入 `-ftest-coverage` 选项编译源文件时产生的，它包含了重建基本块图和给块分配源行号的信息。
@@ -69,7 +69,7 @@ when num is equal to 2...
 
 # 在 main 被执行后，生成了两个 .gcda 文件
 $ ls
-foo.c  foo.gcda  foo.gcno  foo.h  foo.o  img  main.c  main.exe  main.gcda  main.gcno  main.o  makefile  README.md  README-CN.md
+foo.c  foo.gcda  foo.gcno  foo.h  foo.o  img  main.c  main.exe  main.gcda  main.gcno  main.o  makefile  README.md
 ```
 
 > 官方称 `.gcda` 文件记录的是 arc transition counts, value profile counts（这两个英文不知道该如何翻译）和一些摘要信息。
@@ -134,13 +134,13 @@ Overall coverage rate:
 
 ## 代码覆盖率报告
 
-![index](img/index.png)
+![index](https://github.com/shenxianpeng/gcov-example/blob/master/img/index.png)
 
-![example](img/example.png)
+![example](https://github.com/shenxianpeng/gcov-example/blob/master/img/example.png)
 
-![main.c](img/main.c.png)
+![main.c](https://github.com/shenxianpeng/gcov-example/blob/master/img/main.c.png)
 
-![foo.c](img/foo.c.png)
+![foo.c](https://github.com/shenxianpeng/gcov-example/blob/master/img/foo.c.png)
 
 注：git checkout 到 `coverage` 分支下的 `out` 目录进行查看或下载报告。
 
