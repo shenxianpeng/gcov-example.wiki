@@ -1,7 +1,5 @@
 # 使用 Gcov 和 LCOV 对 C/C++ 项目做代码覆盖率测试
 
-[English Readme](Gcov & LCOV)
-
 ## 问题
 
 如果你的 C/C++ 项目没有单元测试代码，而你还想做代码覆盖率测试怎么办？
